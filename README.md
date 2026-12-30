@@ -1,6 +1,6 @@
 <div align="center">
 
-![Profil Radian Syahputra](https://www.gitskins.com/api/section/hero?username=radian-syahputra&theme=studio&style=aura)
+![Tata surya Radian Syahputra](./tata-surya.svg)
 
 _I am the sun; my languages are the planets and my projects their moons._
 
@@ -22,10 +22,18 @@ Working on **yunieb** right now.
 
 ## 🪐 Planets
 
-![Tech stack](https://www.gitskins.com/api/section/stack?username=radian-syahputra&theme=studio&style=aura)
+| Bahasa | Porsi | Grafik |
+|---|---:|---|
+| TypeScript | 70% | `██████████████░░░░░░` |
+| JavaScript | 10% | `██░░░░░░░░░░░░░░░░░░` |
+| Java | 10% | `██░░░░░░░░░░░░░░░░░░` |
+| Python | 8% | `██░░░░░░░░░░░░░░░░░░` |
+| CSS | 1% | `▏░░░░░░░░░░░░░░░░░░░` |
 
 ## 🛰️ Orbit Log
 
-![Statistik GitHub](https://www.gitskins.com/api/section/stats?username=radian-syahputra&theme=studio&style=aura)
+| Days in orbit | Longest orbit | Revolutions this year |
+|:---:|:---:|:---:|
+| **4 days** | **12 days** | **234** |
 
-![Heatmap kontribusi](https://www.gitskins.com/api/section/heatmap?username=radian-syahputra&theme=studio&style=aura)
+15 followers · 22 repositories · ⭐ 22 stars
